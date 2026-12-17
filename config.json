@@ -1,0 +1,60 @@
+{
+  "title": "Buzz Zone – India",
+
+  "github": { "owner": "", "repo": "", "branch": "", "pathPrefix": "" },
+
+  "layers": [
+    {
+      "id": "gov",
+      "name": "Govt restricted zones",
+      "file": "data/restricted.kml",
+      "category": "RESTRICTED",
+      "useKmlColors": false
+    },
+    {
+      "id": "own",
+      "name": "Our zones",
+      "file": "data/zones.kml",
+      "classifyByPrefix": true
+    }
+  ],
+
+  "categories": {
+    "PTG": {
+      "prefix": "PTG",
+      "label": "Potential test ground",
+      "note": "Not flown yet – spot seen, can fly here",
+      "color": "#22c55e"
+    },
+    "NS": {
+      "prefix": "NS",
+      "label": "Flown – with risk",
+      "note": "Flown, but risky (red zone / property nearby)",
+      "color": "#f59e0b"
+    },
+    "RESTRICTED": {
+      "label": "Govt restricted",
+      "note": "Restricted / no-fly zone",
+      "color": "#ef4444"
+    },
+    "OTHER": {
+      "label": "Other (no prefix)",
+      "note": "Name does not start with a known prefix",
+      "color": "#a3a3a3"
+    }
+  },
+
+  "dimOutsideIndia": {
+    "file": "data/india-boundary.geojson",
+    "opacity": 0.6,
+    "outline": true
+  },
+
+  "map": {
+    "startCenter": [22.5, 79.0],
+    "startZoom": 5,
+    "minZoom": 4,
+    "maxZoom": 19,
+    "bounds": [[5.5, 66.0], [38.5, 99.0]]
+  }
+}
